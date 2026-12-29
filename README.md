@@ -6,8 +6,6 @@
 
 **El juego para estudiar el Máster de Profesorado, sin internet.**
 
-Creado por **Elena Pérez González-Tablas**
-
 ![Versión](https://img.shields.io/badge/versi%C3%B3n-1.2-8fcfab)
 ![Android](https://img.shields.io/badge/Android-8%20o%20m%C3%A1s-8fcfab?logo=android&logoColor=white)
 ![iPhone y iPad](https://img.shields.io/badge/iPhone%20y%20iPad-Safari-8fb4e0?logo=apple&logoColor=white)
