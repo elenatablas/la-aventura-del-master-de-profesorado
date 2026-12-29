@@ -26,6 +26,7 @@ Abre el enlace desde el móvil o la tablet.
 ## Qué trae
 
 - **Historias con voz** para repasar cada tema. Cada asignatura tiene su propio escenario: una agencia de detectives, un instituto, un gran teatro...
+- **Más de 9.000 preguntas, todas a la vista.** Cada tema tiene sus rondas de unas 20 y repite las que falles.
 - **Combates de preguntas**, con una explicación de por qué se acierta o se falla.
 - **Gráficos para leer**: cajas y bigotes, curvas, conjuntos y referencias, como los que hay que saber interpretar.
 - **Ensayos de examen** con el formato de cada asignatura. Los fallos restan, como en el examen.
@@ -38,21 +39,27 @@ Abre el enlace desde el móvil o la tablet.
 
 Hace falta una clave. Te la da quien te pasó el enlace.
 
-### Android
+La forma recomendada es desde el navegador. **Es importante instalarla antes de empezar a jugar**: así no pierdes tu progreso y puedes estudiar sin internet.
 
-1. Entra en [la página de descarga](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) y pulsa **Android**. Ocupa 912 MB: mejor con wifi.
-2. Abre el archivo descargado.
-3. Si el móvil pregunta, entra en Ajustes y activa "Permitir desde esta fuente".
-4. Pulsa **Instalar**, abre la app y escribe la clave.
+### Android, con el navegador (recomendado)
+
+1. Abre [la página](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) con **Chrome** o **Brave** y pulsa **Abrir La Aventura**.
+2. Toca los tres puntos y elige **Instalar aplicación** o **Añadir a pantalla de inicio**.
+3. Ábrela desde su icono y escribe la clave.
+4. Pulsa **Guardar todo**, con wifi. Desde ahí funciona sin conexión.
 
 ### iPhone y iPad
 
-1. Abre [la página de descarga](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) con **Safari** y pulsa **iPhone o iPad**.
+1. Abre [la página](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) con **Safari** y pulsa **Abrir La Aventura**.
 2. Toca **Compartir** y elige **Añadir a pantalla de inicio**.
 3. Ábrela desde su icono y escribe la clave.
 4. Pulsa **Guardar todo**, con wifi. Desde ahí funciona sin conexión.
 
-En la página de descarga hay un vídeo corto con todos los pasos.
+### Android, con el archivo APK
+
+Es la misma app en un solo archivo de 919 MB, con todo dentro. Descárgalo desde [la página](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/), ábrelo y, si el móvil pregunta, activa "Permitir desde esta fuente".
+
+En la página hay un vídeo corto con todos los pasos.
 
 ## Preguntas frecuentes
 
@@ -65,7 +72,7 @@ No pide ningún permiso, no usa internet para jugar y no envía ningún dato. El
 <details>
 <summary><strong>¿Dónde se guarda lo que llevo hecho?</strong></summary>
 
-Solo en tu dispositivo. Si borras la app o los datos del navegador, se pierde.
+Solo en tu dispositivo. Si borras la app o los datos del navegador, se pierde. Sin instalarla también se guarda, pero solo en ese navegador: en iPhone, Safari puede borrarlo tras una semana sin entrar y no pasa a la app instalada.
 </details>
 
 <details>
