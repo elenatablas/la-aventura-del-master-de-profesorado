@@ -1,6 +1,6 @@
 /* Para que la app funcione sin conexión cuando se instala desde la web (iPhone y iPad). */
 'use strict';
-const SELLO = "ab869887db", FIJOS = ["index.html", "arranque.js", "puerta.css", "manifest.webmanifest", "medios.json", "LICENCIA.txt", "cerrado/7d1a10a62ca23f216847.bin", "cerrado/sobres.js", "iconos/180.png", "iconos/192.png", "iconos/512.png"], CASA = 'aventura-' + SELLO, MEDIOS = 'aventura-medios';
+const SELLO = "bd0a663228", FIJOS = ["index.html", "arranque.js", "puerta.css", "manifest.webmanifest", "medios.json", "LICENCIA.txt", "cerrado/7cc00b141691d8853a34.bin", "cerrado/sobres.js", "iconos/180.png", "iconos/192.png", "iconos/512.png"], CASA = 'aventura-' + SELLO, MEDIOS = 'aventura-medios';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CASA).then(c => c.addAll(FIJOS.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));

@@ -29,6 +29,7 @@ Abre el enlace desde el móvil o la tablet.
 
 - **Historias con voz** para repasar cada tema. Cada asignatura tiene su propio escenario: una agencia de detectives, un instituto, un gran teatro...
 - **Combates de preguntas**, con una explicación de por qué se acierta o se falla.
+- **Gráficos para leer**: cajas y bigotes, curvas, conjuntos y referencias, como los que hay que saber interpretar.
 - **Ensayos de examen** con el formato de cada asignatura. Los fallos restan, como en el examen.
 - **Siete asignaturas:** BICE, ADA, PCE, SFE, PE, TICS y DE. Solo salen las que se cursan en cada especialidad.
 - **Guiños a cada especialidad**, cromos, niveles y un diploma al terminar.
@@ -41,7 +42,7 @@ Hace falta una clave. Te la da quien te pasó el enlace.
 
 ### Android
 
-1. Entra en [la página de descarga](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) y pulsa **Android**. Ocupa 880 MB: mejor con wifi.
+1. Entra en [la página de descarga](https://elenatablas.github.io/la-aventura-del-master-de-profesorado/) y pulsa **Android**. Ocupa 912 MB: mejor con wifi.
 2. Abre el archivo descargado.
 3. Si el móvil pregunta, entra en Ajustes y activa "Permitir desde esta fuente".
 4. Pulsa **Instalar**, abre la app y escribe la clave.
