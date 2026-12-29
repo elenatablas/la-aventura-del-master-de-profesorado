@@ -1,6 +1,6 @@
 /* Para que la app funcione sin conexión cuando se instala desde la web (iPhone y iPad). */
 'use strict';
-const SELLO = "67d0ff1e8e", FIJOS = ["index.html", "arranque.js", "puerta.css", "manifest.webmanifest", "medios.json", "LICENCIA.txt", "cerrado/65f7ff111066930435e0.bin", "cerrado/sobres.js", "iconos/180.png", "iconos/192.png", "iconos/512.png"], CASA = 'aventura-' + SELLO, MEDIOS = 'aventura-medios';
+const SELLO = "7ab5b4ebf9", FIJOS = ["index.html", "arranque.js", "puerta.css", "manifest.webmanifest", "medios.json", "LICENCIA.txt", "cerrado/65f7ff111066930435e0.bin", "cerrado/sobres.js", "iconos/180.png", "iconos/192.png", "iconos/512.png"], CASA = 'aventura-' + SELLO, MEDIOS = 'aventura-medios';
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CASA).then(c => c.addAll(FIJOS.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
@@ -16,7 +16,7 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || !u.href.startsWith(self.registration.scope)) return;
+  if (e.request.method !== 'GET' || e.request.headers.has('range') || !u.href.startsWith(self.registration.scope)) return;      // los trozos sueltos los guarda arranque.js
   const medio = u.pathname.includes('/cerrado/') && !FIJOS.some(f => u.pathname.endsWith(f));
   e.respondWith((async () => {
     const c = await caches.open(medio ? MEDIOS : CASA), pide = u.pathname.endsWith('/') ? 'index.html' : e.request;
