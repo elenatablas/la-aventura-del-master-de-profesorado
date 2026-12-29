@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="author" content="Elena Pérez González-Tablas">
+  <meta name="theme-color" content="#E3F3E8">
+  <title>La Aventura del Máster de Profesorado</title>
+  <link rel="icon" href="jugar/iconos/192.png">
+  <link rel="apple-touch-icon" href="jugar/iconos/180.png">
+  <style>
+    :root { --fondo: #F3FAF5; --caja: #fff; --tinta: #33283F; --suave: #574A63; --verde: #B5E0C4; --borde: #83C09B; --fuerte: #1F5C44; color-scheme: light dark; }
+    @media (prefers-color-scheme: dark) { :root { --fondo: #131A16; --caja: #1D2A23; --tinta: #F1EEF4; --suave: #C6BFCD; --fuerte: #8FD3B0; } }
+    * { box-sizing: border-box; } body { margin: 0; background: var(--fondo); color: var(--tinta); font: 18px/1.5 "Nunito", "Trebuchet MS", system-ui, sans-serif; }
+    main { max-width: 620px; margin: 0 auto; padding: 22px 16px 40px; } header { text-align: center; } header img { width: 104px; border-radius: 26px; } h1 { margin: 8px 0 0; font-size: 1.8rem; line-height: 1.15; } h2 { font-size: 1.2rem; margin: 30px 0 10px; } header p { margin: 6px 0; }
+    details { background: var(--caja); border: 3px solid var(--borde); border-radius: 20px; margin: 12px 0; } summary { padding: 16px; font-weight: bold; font-size: 1.15rem; cursor: pointer; } details > div { padding: 0 18px 16px; } ol { padding-left: 24px; margin: 8px 0; } li { margin: 7px 0; }
+    .boton { display: block; text-align: center; padding: 14px; margin: 6px 0 12px; font-weight: bold; color: #1A1A1A; background: var(--verde); border: 3px solid var(--borde); border-bottom-width: 7px; border-radius: 18px; text-decoration: none; }
+    summary:focus-visible, .boton:focus-visible { outline: 4px solid var(--fuerte); outline-offset: 2px; } .suave { color: var(--suave); font-size: .95rem; } .aviso { margin: 30px 0; padding: 18px; text-align: center; background: var(--caja); border: 3px solid var(--borde); border-radius: 20px; } [hidden] { display: none; } video { width: 100%; max-height: 80vh; border-radius: 20px; background: #E3F3E8; } footer { margin-top: 34px; text-align: center; font-size: .95rem; } a { color: var(--fuerte); } code { font-size: .72rem; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="jugar/iconos/192.png" alt="">
+    <h1>La Aventura del Máster de Profesorado</h1>
+    <p>El juego para estudiar el Máster de Profesorado, sin internet.</p>
+    <p class="suave">Creado por <strong>Elena Pérez González-Tablas</strong></p>
+  </header>
+  <p id="otro" class="aviso" hidden>La Aventura es para el móvil o la tablet. Abre allí este mismo enlace. Si ya estás en uno, prueba con Chrome o Safari.</p>
+  <div id="instalar">
+  <h2>¿Dónde vas a jugar?</h2>
+  <details name="donde">
+    <summary>Android</summary>
+    <div>
+      <a class="boton" href="https://github.com/elenatablas/la-aventura-del-master-de-profesorado/releases/latest/download/LaAventura.apk" download>Descargar la app (880 MB)</a>
+      <ol><li>Toca el archivo cuando termine de descargarse.</li><li>Si el móvil pregunta, entra en Ajustes y activa "Permitir desde esta fuente".</li><li>Vuelve atrás y pulsa Instalar.</li><li>Ábrela y escribe la clave.</li></ol>
+      <p class="suave">Android 8 o más nuevo. Descárgala con wifi. No pide ningún permiso ni usa internet. Al terminar puedes volver a quitar "Permitir desde esta fuente".</p>
+    </div>
+  </details>
+  <details name="donde">
+    <summary>iPhone o iPad</summary>
+    <div>
+      <p>Ábrelo con Safari:</p>
+      <a class="boton" href="jugar/">Abrir La Aventura</a>
+      <ol><li>Toca Compartir, el cuadrado con la flecha. Si no lo ves, está en los tres puntos.</li><li>Elige "Añadir a pantalla de inicio" y luego Añadir.</li><li>Ábrela desde su icono y escribe la clave.</li><li>Pulsa "Guardar todo", mejor con wifi porque lleva todas las voces. Desde ahí funciona sin conexión.</li></ol>
+    </div>
+  </details>
+  <h2>Cómo se instala, en vídeo</h2>
+  <video src="guia-instalar.mp4" poster="guia.jpg" controls playsinline preload="none"></video>
+  <details><summary>Comprobar la descarga</summary><div><p>LaAventura.apk<br><code>SHA-256: 065568c474dc8f93e57e7b5c986cfea6507f6998a66bfd182525e819974d8c49</code></p></div></details>
+  </div>
+  <footer>
+    <p>© 2026 <strong>Elena Pérez González-Tablas</strong>. Todos pueden usarla gratis para estudiar. Prohibido modificarla o venderla.<br><a href="LICENSE">Licencia CC BY-NC-ND 4.0</a></p>
+    <p class="suave">La clave te la da quien te pasó este enlace.</p>
+  </footer>
+</main>
+<script>
+  /* La misma comprobación que src/arranque.js: solo se ofrece en el móvil y la tablet. */
+  const u = navigator.userAgent, movil = /Android|iPhone|iPad|iPod/.test(u) || (/Macintosh|Linux/.test(u) && navigator.maxTouchPoints > 1);
+  document.getElementById('otro').hidden = movil;
+  document.getElementById('instalar').hidden = !movil;
+</script>
+</body>
+</html>
